@@ -20,6 +20,7 @@ This is a living collection of reliable places to find datasets, from general pl
 
 ## General / Aggregators
 - [data.world](https://data.world/) — Collaborative platform for finding, sharing, and querying datasets.
+- [Fonsora](https://fonsora.net/data/) — Search Canadian dataset editions by topic and inspect their original sources, reuse terms, and available downloads.
 - [Google Dataset Search](https://datasetsearch.research.google.com/) — Search engine across thousands of open data repositories.
 - [Google BigQuery Datasets](https://cloud.google.com/datasets) — Wide variety of public datasets through its Public Dataset Program.
 - [Huwise Hub](https://hub.huwise.com/pages/home/) — Public open data portal hosting thousands of free, curated datasets (government, health, geospatial, etc.) with visualization tools, APIs, and self-service access.
