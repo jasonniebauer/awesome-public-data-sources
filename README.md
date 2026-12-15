@@ -61,6 +61,8 @@ This is a living collection of reliable places to find datasets, from general pl
 ## Other / Niche
 - [OpenAQ](https://openaq.org/) — Global air quality data.
 
+- [Chinese Calendar & Culture Open Data](https://chinesefortunetools.com/data/) — Gregorian–lunar calendar records for 1901–2100, plus solar terms, festivals, and zodiac year boundaries. CSV, JSON, and SQLite downloads with source attribution and checksums.
+
 ## Contributing
 Contributions are welcome! Submit a pull request.
 
