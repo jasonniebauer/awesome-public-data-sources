@@ -53,7 +53,7 @@ This is a living collection of reliable places to find datasets, from general pl
 - Submit a pull request to add a source.
 
 ## Machine Learning & AI-Focused
-- Submit a pull request to add a source.
+- [DataSimula CC0 Synthetic Benchmark Datasets](https://datasimula.com/guides/) — Free public-domain (CC0) relational, time-series telemetry, and JSON Schema/pairwise API verification datasets with a browser-local WebAssembly generator.
 
 ## APIs & Real-Time Data
 - Submit a pull request to add a source.
