@@ -60,6 +60,7 @@ This is a living collection of reliable places to find datasets, from general pl
 
 ## Other / Niche
 - [OpenAQ](https://openaq.org/) — Global air quality data.
+- [Japan Green Tea Production & Trade Dataset (1926–2026)](https://github.com/carrabre/japanese-tea-production-data) — CC BY 4.0 historical CSV/JSON dataset of 100 years of MAFF green tea production, prefecture tencha output, Kyoto auction ratios, and MOF monthly powdered tea exports with a Colab notebook.
 
 ## Contributing
 Contributions are welcome! Submit a pull request.
