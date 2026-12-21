@@ -47,7 +47,7 @@ This is a living collection of reliable places to find datasets, from general pl
 - Submit a pull request to add a source.
 
 ## Geospatial & Environment
-- Submit a pull request to add a source.
+- [TossMap](https://tossmap.com/data/) — Verified US household drop-off data (source URL and last-checked date on every record). Free sample at https://tossmap.com/data/. Agents pay per call via x402 with no account: https://api.tossmap.com/llms.txt
 
 ## Social Sciences & Demographics
 - Submit a pull request to add a source.
