@@ -41,7 +41,7 @@ This is a living collection of reliable places to find datasets, from general pl
 - [WHO Global Health Observatory](https://www.who.int/data/gho) — Global health statistics.
 
 ## Finance & Economics
-- Submit a pull request to add a source.
+- [Tokyo Condo Explorer (free sample)](https://huggingface.co/datasets/japandigitalworks/tokyo-condo-explorer-free-sample) — Free CSV of 1,000 selected 2025 condominium transactions across Tokyo’s 23 wards, with sale price, floor area and nearest-station information from Japan’s MLIT open data (PDL 1.0).
 
 ## Science & Research
 - Submit a pull request to add a source.
