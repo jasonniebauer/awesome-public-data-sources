@@ -41,7 +41,7 @@ This is a living collection of reliable places to find datasets, from general pl
 - [WHO Global Health Observatory](https://www.who.int/data/gho) — Global health statistics.
 
 ## Finance & Economics
-- Submit a pull request to add a source.
+- [Second Summit Job Market Data](https://secondsummit.ai/jobs-data/data/) — Monthly U.S. city, metro, and state tables on advertised pay and remote work from postings on employer career pages.
 
 ## Science & Research
 - Submit a pull request to add a source.
