@@ -32,6 +32,7 @@ This is a living collection of reliable places to find datasets, from general pl
 - [Data USA](https://datausa.io/) — Free platform that allows users to collect, analyze, and visualize shared U.S. government data.
 - [USAFacts](https://usafacts.org/) — Non-partisan data on U.S. economy, population, health, etc.
 - [USAspending.gov](https://www.usaspending.gov/) — U.S. government's primary portal for federal spending transparency, covering contracts, grants, loans, and awards with searchable/downloadable data and APIs.
+- [Strukt Public Works Observatory](https://struktpro.fr/chiffres-marches-travaux-publics/criteres-attribution) — Download French public works tender evaluation weights by trade and department, with source notices and a separate sample of tender rules.
 
 ## Health & Medicine
 - [CDC Data & Statistics](https://www.cdc.gov/datastatistics/index.html) — Public health datasets from the Centers for Disease Control.
