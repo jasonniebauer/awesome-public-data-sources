@@ -60,6 +60,7 @@ This is a living collection of reliable places to find datasets, from general pl
 
 ## Other / Niche
 - [OpenAQ](https://openaq.org/) — Global air quality data.
+- [Gyeonggipan — KBO Inning Scores (2023–2026)](https://gyeonggipan.com/resources/kbo-2023-2026-inning-leads/) — CSV files with inning-by-inning scores for 2,880 KBO regular-season games, with summary tables and reproducible Node.js code.
 
 ## Contributing
 Contributions are welcome! Submit a pull request.
