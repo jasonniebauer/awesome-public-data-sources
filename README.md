@@ -53,7 +53,7 @@ This is a living collection of reliable places to find datasets, from general pl
 - Submit a pull request to add a source.
 
 ## Machine Learning & AI-Focused
-- Submit a pull request to add a source.
+- [Tokino storefront recommendation counts](https://tokino.ai/study/storefront) — CC BY 4.0 aggregate CSV of 2,335 sampled storefront listings checked against 400 ChatGPT answers across ten US cities and four categories on December 14, 2026 ([archived dataset DOI](https://doi.org/10.6084/m9.figshare.35535304)).
 
 ## APIs & Real-Time Data
 - Submit a pull request to add a source.
